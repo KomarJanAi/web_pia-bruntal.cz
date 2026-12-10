@@ -1,3 +1,9 @@
-node_modules
-.git
-*.md
+# Do buildu jde jen to, co Dockerfile potřebuje: site/ a docker/.
+*
+!site
+!docker
+**/node_modules
+**/dist
+**/.astro
+**/.env
+**/.env.*

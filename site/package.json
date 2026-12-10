@@ -1,0 +1,17 @@
+{
+  "name": "web-pia-bruntal-cz-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1 --port 4344",
+    "build": "astro build",
+    "preview": "astro preview --host 127.0.0.1 --port 4344"
+  },
+  "dependencies": {
+    "astro": "^7.5.0"
+  },
+  "overrides": {
+    "css-what": "^8.1.0",
+    "css-select": "^7.0.0"
+  }
+}

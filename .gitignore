@@ -1,0 +1,19 @@
+# Mimo git (zálohuje se s ~/Documents, do repa nikdy)
+backups/
+_archive/
+assets/
+scratch/
+
+# Tajné údaje
+.env
+.env.*
+!.env.example
+
+# Build a závislosti
+node_modules/
+dist/
+.astro/
+
+# Editor a systém
+.DS_Store
+*.log
