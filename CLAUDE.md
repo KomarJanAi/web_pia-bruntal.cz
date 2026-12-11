@@ -19,8 +19,10 @@ Popis, struktura a příkazy jsou v `README.md`.
 - Nasazení: push do `main` → Coolify. Před pushem: `npm test` a lokální `docker build` + kontrola v prohlížeči.
 - **Nic se nenačítá z Googlu** (kvůli tomu web nepotřebuje cookie lištu): žádné Google Fonts (písma jen vlastní
   `woff2` v `site/public/fonts/`), žádná vložená Google mapa, kalendář, YouTube, reCAPTCHA ani Analytics.
-  Vložená mapa jen OpenStreetMap (Leaflet uložený u webu) nebo Mapy.cz; na Google Mapy jen odkaz „Zobrazit v mapě“
-  (`https://www.google.com/maps/search/?api=1&query=<adresa>`). Odkazy na Google jsou v pořádku.
+  Vložená mapa jen OpenStreetMap (rám `openstreetmap.org/export/embed.html` nebo Leaflet uložený u webu), nikdy
+  Google ani Mapy.cz (ukládají cookies). Pod každou mapou vždy odkaz „Zobrazit v mapě“ do Google Map
+  (`https://www.google.com/maps/search/?api=1&query=<adresa>`) nebo Mapy.cz, v novém okně
+  (`target="_blank" rel="noopener noreferrer"`). Odkazy na Google jsou v pořádku.
 - Po změně stavu webu aktualizovat README a wiki (`/wiki update <id>`).
 
 ## Specifika tohoto webu
